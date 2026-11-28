@@ -920,6 +920,10 @@
    "black-population-nebraska": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3ejochs6g2e",
     "at": "2026-11-28T10:47:51.665008+00:00"
+   },
+   "black-population-pittsburgh": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3flh5vtn327",
+    "at": "2026-11-28T20:52:19.212399+00:00"
    }
   }
  }
