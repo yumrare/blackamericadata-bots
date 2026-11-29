@@ -944,6 +944,10 @@
    "black-population-iowa": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3g3ad6zm227",
     "at": "2026-11-29T01:34:49.739996+00:00"
+   },
+   "black-population-norfolk-virginia-beach": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3g7terzyy2k",
+    "at": "2026-11-29T02:57:03.909946+00:00"
    }
   }
  }
