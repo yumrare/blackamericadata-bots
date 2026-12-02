@@ -1064,6 +1064,10 @@
    "black-population-maine": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3p6cvc6742z",
     "at": "2026-12-02T16:23:54.718806+00:00"
+   },
+   "black-population-baton-rouge": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3pbkzaszh27",
+    "at": "2026-12-02T17:22:08.507240+00:00"
    }
   }
  }
