@@ -1088,6 +1088,10 @@
    "black-population-new-mexico": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3rq6vwdku2s",
     "at": "2026-12-03T16:49:07.991068+00:00"
+   },
+   "black-population-little-rock": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3rubpmadq26",
+    "at": "2026-12-03T18:02:17.016558+00:00"
    }
   }
  }
