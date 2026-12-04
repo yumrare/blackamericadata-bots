@@ -1136,6 +1136,10 @@
    "black-population-hawaii": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3usjx5w532a",
     "at": "2026-12-04T22:09:05.062622+00:00"
+   },
+   "black-population-tulsa": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3uvupqlwc2l",
+    "at": "2026-12-04T23:08:47.634567+00:00"
    }
   }
  }
