@@ -1208,6 +1208,10 @@
    "black-population-idaho": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3ynd56sy626",
     "at": "2026-12-06T10:46:26.756345+00:00"
+   },
+   "black-population-syracuse": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n3zqgxnnz423",
+    "at": "2026-12-06T21:14:56.131028+00:00"
    }
   }
  }
