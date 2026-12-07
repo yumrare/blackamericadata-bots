@@ -1232,6 +1232,10 @@
    "black-population-wyoming": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n42ai7vrnl2e",
     "at": "2026-12-07T02:01:58.205975+00:00"
+   },
+   "black-population-omaha": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n42eohvl442l",
+    "at": "2026-12-07T03:17:02.908426+00:00"
    }
   }
  }
