@@ -1256,6 +1256,10 @@
    "black-population-north-dakota": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n44wqk5g5627",
     "at": "2026-12-08T03:45:39.183867+00:00"
+   },
+   "black-population-des-moines": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n452qmhjqz2s",
+    "at": "2026-12-08T04:57:16.582054+00:00"
    }
   }
  }
