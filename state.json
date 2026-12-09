@@ -1304,6 +1304,10 @@
    "black-population-nevada": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n47ecthu4a27",
     "at": "2026-12-09T02:53:51.049272+00:00"
+   },
+   "black-population-hartford": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n47iawr2d423",
+    "at": "2026-12-09T04:04:22.362989+00:00"
    }
   }
  }
