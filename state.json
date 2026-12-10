@@ -1352,6 +1352,10 @@
    "black-population-oregon": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n4cnmcrxqo2c",
     "at": "2026-12-10T10:18:11.994054+00:00"
+   },
+   "black-population-albany": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n4crs25cfm2l",
+    "at": "2026-12-10T11:32:59.253866+00:00"
    }
   }
  }
