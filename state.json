@@ -1328,6 +1328,10 @@
    "black-population-washington": {
     "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n4ao67qgt324",
     "at": "2026-12-09T15:22:53.316034+00:00"
+   },
+   "black-population-providence": {
+    "uri": "at://did:plc:k5cd6fs2owcabafrl4ez5oq5/app.bsky.feed.post/3n4byomuw3o2e",
+    "at": "2026-12-10T04:03:41.127898+00:00"
    }
   }
  }
